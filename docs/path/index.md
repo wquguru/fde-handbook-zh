@@ -1,3 +1,8 @@
+---
+
+description: "Anthropic 给 FDE 做的官方学习路径共 11 门课，三段走完，结业作业是给真实客户写一份试点方案。完整路径只对 Claude 合作伙伴开放，其中 8 门可以在 Claude Academy 免费学。"
+---
+
 # 学习路径 · 11 门课
 
 <p class="lead">Anthropic 给 FDE 做的官方学习路径共 11 门课，三段走完，结业作业是给真实客户写一份试点方案。完整路径只对 Claude 合作伙伴开放，其中 8 门可以在 Claude Academy 免费学。</p>
@@ -10,18 +15,17 @@
 
 ## 锁住的 3 门，用什么补
 
-第三段「交付」是这份工作的大头，偏偏两门都只给合作伙伴。下面这些公开资源能补上大部分：
+第三段「交付」是这份工作的大头，偏偏两门都只给合作伙伴。手册里已经把公开能拿到的部分整理好了：
 
-| 锁住的课 | 公开替代 |
+| 锁住的课 | 在本手册里读 |
 |---|---|
-| 交付方法论 | Anthropic FDE 团队的 [How Anthropic's engineers turn ideas into AI agents](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)，也就是本手册 [13 步方法论](/method/) 的出处 |
-| 推动企业落地 Claude | Claude Academy 的 [Deploying Claude Enterprise with confidence](https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence) |
-| 平台与模型基础 | [Building with the Claude API](https://academy.claude.com/courses/building-with-the-claude-api) 加上 [怎么挑模型](https://academy.claude.com/tutorials/choosing-the-right-claude-model) 教程 |
+| 交付方法论 | [13 步方法论](/method/)，Anthropic FDE 团队公开方法论的中文精读 |
+| 推动企业落地 Claude | [阶段 5 · 持续运营](/method/05-sustain)，放量、回滚、培训、维护 |
+| 平台与模型基础 | [阶段 2 · 发现与设计](/method/02-discover-design)，架构、平台和验收标准 |
 
-评估是交付里最吃功夫的一步，建议再加一门 [Introduction to evals](https://academy.claude.com/courses/introduction-to-evals)。
+还想看原文和延伸课程，在 [官方资源](/resources) 页统一列出了链接。
 
 ## 关于数字的说明
 
 - 学习路径页需要合作伙伴账号登录，「11 门课、约 9.5 小时」来自公开的二手整理，我们无法直接核对。
-- 单门课的时长，Claude Academy 页面和二手整理有出入，这里不列，以课程页为准。
-- 课程链接都来自 [Claude Academy 课程目录](https://academy.claude.com/courses)。「怎么挑模型」是一篇教程，不在课程目录里，链接来自二手整理。
+- 单门课的时长，课程页和二手整理有出入，这里不列。

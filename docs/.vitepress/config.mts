@@ -15,14 +15,36 @@ export default defineConfig({
     ['link', { rel: 'icon', type: 'image/svg+xml', href: `${base}favicon.svg` }],
     ['meta', { name: 'theme-color', content: '#F0EEE6' }],
     ['meta', { property: 'og:type', content: 'website' }],
-    ['meta', { property: 'og:title', content: 'FDE 手册 · 把 AI agent 带进企业' }],
-    ['meta', { property: 'og:description', content: '5 阶段 13 步方法论 + 学习路径 + 贯穿案例 + 模板，中文、免费、开源' }],
-    ['meta', { property: 'og:image', content: `${site}og.png` }],
-    ['meta', { property: 'og:url', content: site }],
+    ['meta', { property: 'og:site_name', content: 'FDE 手册' }],
+    ['meta', { property: 'og:locale', content: 'zh_CN' }],
     ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
     ['meta', { name: 'twitter:site', content: '@wquguru' }],
-    ['meta', { name: 'twitter:image', content: `${site}og.png` }],
+    ['meta', { name: 'twitter:creator', content: '@wquguru' }],
   ],
+  transformHead({ pageData, siteData }) {
+    const rel = pageData.relativePath.replace(/\.md$/, '')
+    const isHome = rel === 'index' || rel === '404'
+    const path = rel.replace(/(^|\/)index$/, '$1')
+    const url = site + path
+    const slug = isHome ? '' : rel.replace(/\/index$/, '').replace(/\//g, '-')
+    const image = isHome ? `${site}og.png` : `${site}og/${slug}.png`
+    const title = isHome ? 'FDE 手册 · 把 AI agent 带进企业' : `${pageData.title} · FDE 手册`
+    const desc = pageData.description || siteData.description
+    return [
+      ['link', { rel: 'canonical', href: url }],
+      ['meta', { property: 'og:title', content: title }],
+      ['meta', { property: 'og:description', content: desc }],
+      ['meta', { property: 'og:url', content: url }],
+      ['meta', { property: 'og:image', content: image }],
+      ['meta', { property: 'og:image:width', content: '1200' }],
+      ['meta', { property: 'og:image:height', content: '630' }],
+      ['meta', { property: 'og:image:alt', content: title }],
+      ['meta', { name: 'twitter:title', content: title }],
+      ['meta', { name: 'twitter:description', content: desc }],
+      ['meta', { name: 'twitter:image', content: image }],
+    ]
+  },
+  sitemap: { hostname: site },
   themeConfig: {
     logo: '/favicon.svg',
     siteTitle: 'FDE 手册',

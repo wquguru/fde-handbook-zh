@@ -1,3 +1,8 @@
+---
+
+description: "本手册的全部出处。有出入的地方，以原文为准。"
+---
+
 # 官方资源
 
 <p class="lead">本手册的全部出处。有出入的地方，以原文为准。</p>
@@ -10,7 +15,8 @@
 
 - [Claude Academy 课程目录](https://academy.claude.com/courses)
 - [FDE 学习路径](https://anthropic-partners.skilljar.com/path/claude-fde)：需 Claude 合作伙伴账号
-- 本手册整理的 11 门课与公开替代：[学习路径](/path/)
+- 本手册整理的 11 门课：[学习路径](/path/)
+- 补交付短板的公开课：[Introduction to evals](https://academy.claude.com/courses/introduction-to-evals)、[Deploying Claude Enterprise with confidence](https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence)、[Building with the Claude API](https://academy.claude.com/courses/building-with-the-claude-api)
 
 ## 延伸阅读（原文中引用）
 

@@ -1,3 +1,8 @@
+---
+
+description: "四步：摸清场景、设计 agent 架构、设计 agent 平台、定验收标准。这一阶段结束时，要做什么、做成什么样算成功，应该都已经白纸黑字写下来了。"
+---
+
 # 阶段 2 · 发现与设计
 
 <p class="lead">四步：摸清场景、设计 agent 架构、设计 agent 平台、定验收标准。这一阶段结束时，要做什么、做成什么样算成功，应该都已经白纸黑字写下来了。</p>
@@ -24,7 +29,7 @@
 
 先别急着画 agent。先把**目标流程**重新想一遍，写得和现状流程一样细，这样专家才能逐条对比，看出哪里变了、哪里有风险。
 
-然后再设计 agent 本身：什么事件触发它、它能用哪些工具、在哪些决策点要判断、什么情况升级给人、要不要拆成子 agent。Anthropic 的 [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents) 是这一步的好参考。
+然后再设计 agent 本身：什么事件触发它、它能用哪些工具、在哪些决策点要判断、什么情况升级给人、要不要拆成子 agent。原文推荐的参考资料见 [官方资源](/resources)。
 
 ## 04 设计 agent 平台 {#step-04}
 

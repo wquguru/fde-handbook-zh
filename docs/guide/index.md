@@ -1,3 +1,8 @@
+---
+
+description: "FDE 是 Forward Deployed Engineer，直译「前线部署工程师」，国内更常叫驻场工程师。他们坐到客户那边，把 AI 从一个想法做成每天在生产里跑的 agent。"
+---
+
 # 什么是 FDE
 
 <p class="lead">FDE 是 Forward Deployed Engineer，直译「前线部署工程师」，国内更常叫驻场工程师。他们坐到客户那边，把 AI 从一个想法做成每天在生产里跑的 agent。</p>
