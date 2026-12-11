@@ -37,6 +37,7 @@
 .vp-doc tr:last-child td { border-bottom: none; }
 @media (max-width: 640px) {
   .vp-doc table { display: block; overflow-x: auto; }
+  .vp-doc td:first-child, .vp-doc th:first-child { white-space: nowrap; }
   .vp-doc h1 { font-size: 32px; }
   .vp-doc h2 { font-size: 24px; }
 }
